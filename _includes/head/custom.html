@@ -15,3 +15,26 @@
 <meta name="theme-color" content="#ffffff"/>
 
 <!-- end custom head snippets -->
+
+<style>
+@media (min-width: 64em) {
+  #site-nav.greedy-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #site-nav > .visible-links {
+    flex: 0 0 auto;
+  }
+
+  #site-nav .visible-links > li:not(.persist) > a {
+    margin-inline: 0.55rem;
+  }
+
+  #site-nav > .greedy-nav__toggle {
+    position: static;
+    flex: 0 0 auto;
+  }
+}
+</style>
