@@ -20,8 +20,8 @@ main:
     url: /grants/
   - title: "Research"
     url: /research-hilight/
-  - title: "Works"
-    url: /works/
+  #- title: "Works"
+   # url: /works/
   # - title: "Talks"
     # url: /talks/
   - title: "People"
