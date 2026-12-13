@@ -14,24 +14,24 @@
 <link rel="icon" href="/images/favicon.ico"/>
 <meta name="theme-color" content="#ffffff"/>
 <style>
+#site-nav > .greedy-nav__toggle {
+  position: static;
+}
+
 @media (min-width: 64em) {
-  #site-nav.greedy-nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  #site-nav > .visible-links {
-    flex: 0 0 auto;
-  }
-
   #site-nav .visible-links > li:not(.persist) > a {
     margin-inline: 0.55rem;
   }
+}
 
-  #site-nav > .greedy-nav__toggle {
-    position: static;
-    flex: 0 0 auto;
+@media (max-width: 63.99em) {
+  #site-nav .visible-links > .masthead__menu-item--lg {
+    padding-inline-end: 0.25rem;
+  }
+
+  #site-nav .masthead__menu-item--lg img {
+    max-width: min(145px, 38vw);
+    height: auto;
   }
 }
 </style>
